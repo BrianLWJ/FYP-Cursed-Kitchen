@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a79ea805080b204a87dc36c7360aaf4, type: 3}
+  m_Name: Patroller Data SO
+  m_EditorClassIdentifier: Assembly-CSharp::PatrollerDataSO
+  enemyId: 
+  displayName: P
+  prefab: {fileID: 2168068442106150883, guid: c6ffed47a8b9a4e41a2dd3746f59e532, type: 3}
+  resourcePath: 
+  moveSpeed: 3.5
+  detectionRange: 20
+  catchDistance: 1.5
+  isHostile: 1
+  canInvestigateInformant: 1
+  alertRecheckInterval: 1
+  alertInvestigationWait: 3
+  alertMovementSpeedMultiplier: 0.8
+  baseSpawnChance: 1
+  minDistanceFromStart: 25
+  patrolRadius: 25
+  patrolSpeedMultiplier: 0.5
+  waitMin: 1.5
+  waitMax: 4
+  sightHalfAngle: 55
+  eyeHeight: 1.5
+  hearingRange: 4
+  loseSightSeconds: 5
+  obstructionMask:
+    serializedVersion: 2
+    m_Bits: 119
+  attackCooldown: 2

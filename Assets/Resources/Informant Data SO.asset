@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2be2b8929f1358d44be80ee248eb6c15, type: 3}
+  m_Name: Informant Data SO
+  m_EditorClassIdentifier: Assembly-CSharp::InformantDataSO
+  enemyId: 
+  displayName: I
+  prefab: {fileID: 7209925234632813666, guid: 319d06fbc58e24f4db100529d61ed1bc, type: 3}
+  resourcePath: 
+  moveSpeed: 3.5
+  detectionRange: 20
+  catchDistance: 1.5
+  isHostile: 1
+  canInvestigateInformant: 1
+  alertRecheckInterval: 1
+  alertInvestigationWait: 3
+  alertMovementSpeedMultiplier: 0.8
+  baseSpawnChance: 1
+  minDistanceFromStart: 25
+  broadcastRange: 30
+  alertDuration: 12
+  attackCooldown: 2
